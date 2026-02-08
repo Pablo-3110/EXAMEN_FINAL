@@ -1,0 +1,87 @@
+/* ====== FONDO ARCOÍRIS SUAVE ====== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #ff9a9e,
+    #fad0c4,
+    #fbc2eb,
+    #a6c1ee,
+    #c2e9fb,
+    #d4fc79,
+    #96e6a1
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+}
+
+
+/* ====== TARJETA LOGIN / REGISTRO ====== */
+.login-card {
+  background: rgba(40, 30, 60, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 35px;
+  width: 100%;
+  max-width: 420px;
+  color: white;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: scale(1.02);
+}
+
+
+/* ====== INPUTS ====== */
+.form-control {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.form-control::placeholder {
+  color: #e0e0e0;
+}
+
+.form-control:focus {
+  background: rgba(255,255,255,0.3);
+  color: white;
+  box-shadow: 0 0 10px rgba(255,255,255,0.4);
+  outline: none;
+}
+
+
+/* ====== BOTÓN ====== */
+.btn-gradient {
+  background: linear-gradient(90deg, #ff8a00, #e52e71, #9b00ff);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+
+
+/* ====== LINKS ====== */
+a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
